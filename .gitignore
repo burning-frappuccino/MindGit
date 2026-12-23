@@ -1,0 +1,23 @@
+# Local workspace, session data, caches and build artifacts
+.codex/
+.mindgit/
+*.local
+*.jsonl
+*.log
+*.lock
+!dependencies.lock
+*.db*
+*.jar
+lib/
+app/
+out/
+dist/
+v1/
+live.cmd
+sandbox/*
+!sandbox/ConversationsCheck.java
+!sandbox/IntegrationCheck.java
+!sandbox/EdgeCheck.java
+!sandbox/hook-test.cjs
+.idea/
+.vscode/

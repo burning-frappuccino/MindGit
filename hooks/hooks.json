@@ -1,0 +1,8 @@
+{
+  "description": "MindGit: select the current conversation in this project. No prompt text is saved.",
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "node ./hooks/focus.cjs", "timeout": 3 }] }
+    ]
+  }
+}

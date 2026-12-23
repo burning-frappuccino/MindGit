@@ -1,0 +1,5 @@
+[
+ {"id":"01","text":"核心用 Java，存储用 SQLite，同时研究注入防御与 Token 优化"},
+ {"id":"02","text":"本地 Embedding 同时考虑隐私与性能","paths":["Semantic Engine/隐私","Semantic Engine/性能"]},
+ {"id":"03","text":"SQLite 开启事务"}
+]
